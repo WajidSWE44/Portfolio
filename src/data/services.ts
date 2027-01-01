@@ -1,0 +1,9 @@
+import { Layers, Monitor, Server, Store, Bot, BrainCircuit } from "lucide-react";
+export const services = [
+  { title: "Full-Stack Web Development", icon: Layers, text: "Development of modern, responsive, and functional web applications using contemporary frontend and backend technologies.", items: ["Custom web apps","Frontend and backend","Database integration","REST APIs","Business applications"], tags: ["Next.js","SQLite"] },
+  { title: "Frontend Development", icon: Monitor, text: "Building clean, interactive, responsive user interfaces that provide a smooth experience across devices.", items: ["React apps","Next.js websites","Interactive dashboards","UI improvements","Website optimization"], tags: ["React","Tailwind"] },
+  { title: "Backend & API Development", icon: Server, text: "Developing application logic, database integrations, and APIs that power reliable software systems.", items: ["REST APIs","Database design","Application logic","API integration"], tags: ["FastAPI","PHP"] },
+  { title: "Business Management Systems", icon: Store, text: "Building practical software solutions to help businesses manage their daily operations more efficiently.", items: ["Billing","Inventory","Sales and ledger","Dashboards","Custom management apps"], tags: ["TypeScript","SQL"] },
+  { title: "AI Integration & Automation", icon: Bot, text: "Integrating AI capabilities into applications and developing automation workflows to improve digital processes.", items: ["AI API integration","AI-powered features","Chat interfaces","Workflow automation"], tags: ["Gemini","Groq"] },
+  { title: "Machine Learning Solutions", icon: BrainCircuit, text: "Developing experimental and practical machine learning solutions for data-driven applications.", items: ["Data preprocessing","Model development","Evaluation","Model integration"], tags: ["TensorFlow","Scikit-learn"] },
+];

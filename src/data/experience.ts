@@ -1,0 +1,4 @@
+export const experience = [
+  { role: "Software Development Intern", org: "Incology Systems, on-site", dates: "June 2026 – September 2026", text: "Worked on frontend and backend development, contributing to real customer-facing software projects.", points: ["Contributed to an electrical shop system: billing, sales, inventory and ledger","Contributed to the Boxxed restaurant dashboard","Gained experience on real customer projects"], tech: ["React","Next.js","TypeScript","JavaScript","SQLite"] },
+  { role: "Machine Learning / Deep Learning Fellow", org: "Buildables, remote", dates: "August 2025 – November 2025", text: "Practical model development and experimentation in a remote fellowship.", points: ["Trained CNN and LSTM models, about 92% average accuracy","Applied cross-validation and tuning across 5+ datasets","Performed model training and evaluation"], tech: ["Python","TensorFlow","Keras","Scikit-learn"] },
+];

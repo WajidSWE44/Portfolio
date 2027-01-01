@@ -1,0 +1,1 @@
+export const education = [{ school: "Mehran University of Engineering and Technology (MUET)", degree: "BE Software Engineering", dates: "Expected July 2027", cgpa: "3.17/4.00", location: "Jamshoro, Sindh, Pakistan" }];
